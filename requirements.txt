@@ -1,0 +1,7 @@
+langchain==1.1.0
+langgraph
+langchain_community
+langchain-groq
+langchain-google-genai
+python-dotenv
+ipykernel
